@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>READING MANAGEMENT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans:wght@100..900&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@200..900&family=Nanum+Myeongjo:wght@400;700;800&family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#07290c',
+              'primary-container': '#1e3f20',
+              'primary-fixed-dim': '#aad1a6',
+              background: '#faf9f6',
+              'background-light': '#FAF9F6',
+              'background-dark': '#102211',
+              surface: '#ffffff',
+              'surface-bright': '#faf9f6',
+              'surface-dim': '#dbdad7',
+              'surface-variant': '#e3e2e0',
+              'surface-container-lowest': '#ffffff',
+              'surface-container-low': '#f4f3f1',
+              'surface-container': '#efeeeb',
+              'surface-container-high': '#e9e8e5',
+              'surface-container-highest': '#e3e2e0',
+              'text-main': '#2c2c2c',
+              'text-muted': '#8e8e8e',
+              muted: '#8e8e8e',
+              accent: '#c0d6c1',
+              border: '#e5e5e5',
+              'border-color': '#e5e5e5',
+              'surface-border': '#e5e5e5',
+              outline: '#737970',
+              'outline-variant': '#c2c8be',
+              'on-background': '#1a1c1a',
+              'on-surface': '#1a1c1a',
+              'on-surface-variant': '#424840',
+              'on-primary': '#ffffff',
+              'on-primary-container': '#86ab83',
+              'on-secondary': '#ffffff',
+              'on-secondary-container': '#586656',
+            },
+            fontFamily: {
+              display: ['Newsreader', 'serif'],
+              headline: ['Newsreader', 'Nanum Myeongjo', 'serif'],
+              body: ['Noto Serif KR', 'serif'],
+              sans: ['Inter', 'Noto Sans KR', 'sans-serif'],
+              label: ['Inter', 'sans-serif'],
+              'serif-body': ['Newsreader', 'serif'],
+            },
+            borderRadius: {
+              DEFAULT: '0px',
+              sm: '0px',
+              lg: '0px',
+              xl: '0px',
+              full: '9999px',
+            },
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
